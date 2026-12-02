@@ -35,4 +35,59 @@ Admittance: $\displaystyle \mathbf{Y} = \frac{1}{\mathbf{Z}}$
 
 $\displaystyle \mathbf{Y} = G \pm B$ \hspace{0.5em} $G$: conductance, $B$: susceptance
 
+\textbf{TODO: Transfer function/Bode plots}
+
+...
+...
+...
+...
+...
+...
+
+\textbf{Series resonance}
+
+Resonance: When the circuit has a purely resistive impedance ($\Im \left(\mathbf{Z} \right) = 0$)
+
+Resonant frequency $\displaystyle \omega_0 = \frac{1}{\sqrt{LC}}$
+
+Half power frequencies $\omega_1$ and $\omega_2$:
+
+$\displaystyle \omega_1 = \sqrt{\left( \frac{R}{2L}\right)^2 + \frac{1}{LC} } - \frac{R}{2L}$
+
+$\displaystyle \omega_2 = \sqrt{\left( \frac{R}{2L}\right)^2 + \frac{1}{LC} } + \frac{R}{2L}$
+
+Quality factor $\displaystyle Q = \frac{\omega_0L}{R} = \frac{1}{\omega_0 CR} = 2\pi \frac{W_{peak}}{W_{dissipated}}$
+
+Bandwidth $\displaystyle B = \frac{R}{L} = \frac{\omega_0}{Q} = \omega_2 - \omega_1$
+
+For $Q \ge 10$: $\displaystyle \omega_1 \simeq \omega_0 - \frac{B}{2} \hspace{2em} \omega_2 \simeq \omega_0 + \frac{B}{2}$
+
+\textbf{Parallel resonance}
+
+Resonance: When the circuit has a purely resistive impedance ($\Im \left( \mathbf{Y}\right) = 0$)
+
+Resonant frequency $\displaystyle \omega_0 = \frac{1}{\sqrt{LC}}$
+
+Half power frequencies $\omega_1$ and $\omega_2$:
+
+$\displaystyle \omega_1 = \sqrt{\left( \frac{1}{2RC} \right)^2 + \frac{1}{LC}} - \frac{1}{2RC}$
+
+$\displaystyle \omega_2 = \sqrt{\left( \frac{1}{2RC} \right)^2 + \frac{1}{LC}} + \frac{1}{2RC}$
+
+Quality factor $\displaystyle Q = \frac{\omega_0L}{B} = \omega_0 RC = \frac{R}{\omega_0L}$
+
+Bandwidth $\displaystyle B = \frac{1}{RC} = \omega_2 - \omega_1$
+
+For $Q \ge 10$: $\displaystyle \omega_1 \simeq \omega_0 - \frac{B}{2} \hspace{2em} \omega_2 \simeq \omega_0 + \frac{B}{2}$
+
+\textbf{Passive filters}
+
+\textit{High-pass and Low-pass filters}
+
+Corner frequency $\displaystyle \omega_c = \frac{1}{RC}$ When $|\mathbf{H}(\omega)| = 1/\sqrt2$
+
+\textit{Band-pass and Band-stop filters}
+
+Center frequency: $\displaystyle \omega_0 = \frac{1}{\sqrt{LC}}$
+
 \end{document}
