@@ -25,9 +25,9 @@ jobs:
       - name: Rename PDF with compile date
         run: |
           date_str="$(date +%d-%m-%Y)"
-          echo "PDF_NAME=lca-cheatsheet-${date_str}.pdf" >> "$GITHUB_ENV"
+          echo "PDF_NAME=lcb-cheatsheet-${date_str}.pdf" >> "$GITHUB_ENV"
           echo "RELEASE_TAG=${date_str}-${GITHUB_SHA::7}" >> "$GITHUB_ENV"
-          mv main.pdf "lca-cheatsheet-${date_str}.pdf"
+          mv main.pdf "lcb-cheatsheet-${date_str}.pdf"
 
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v4
