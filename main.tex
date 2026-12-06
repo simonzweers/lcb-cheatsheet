@@ -96,4 +96,29 @@ Corner frequency $\displaystyle \omega_c = \frac{1}{RC}$ When $|\mathbf{H}(\omeg
 
 Center frequency: $\displaystyle \omega_0 = \frac{1}{\sqrt{LC}}$
 
+\textbf{AC Power}
+
+Instantaneous power: $p(t) = v(t)i(t)$
+
+For $v(t) = V_m\cos(\omega t + \theta_v)$, \hspace{1em} $i(t) = I_m\cos(\omega t + \theta_i)$
+
+$\displaystyle p(t) = \frac{1}{2}V_mI_m \left( \cos( \theta_v - \theta_i) + \cos(2\omega t + \theta_v + \theta_i) \right)$
+
+Average power: $\displaystyle P = \frac{1}{T} \int_0^T p(t) dt$
+
+For sinusoids: $\displaystyle P = \frac{1}{2}V_mI_m\cos(\theta_v - \theta_i) = \frac{1}{2} \Re\{\mathbf{VI}^\ast\}$
+
+When $\theta_v = \theta_i$: $\displaystyle P = \frac{1}{2}|\mathbf{I}|^2R$
+
+Maximum power transfer when: $\mathbf{Z}_L = \mathbf{Z}_{Th}^\ast$
+
+Maximum average power: $\displaystyle P_{max} = \frac{|\mathbf{V}_{Th}|^2}{8R_{Th}}$
+
+For purely resistive loads: $R_L = |\mathbf{Z}_{Th}|$
+
+RMS Value: $\displaystyle X_{rms} = \sqrt{\frac{1}{T}\int_0^T x^2 dt}$
+
+For $x(t) = X_m \cos(\omega t)$, \hspace{1em} $\displaystyle X_{rms} = \frac{X_m}{\sqrt{2}}$
+
+
 \end{document}
